@@ -22,3 +22,9 @@ Bloqueo reproducido: 500 movimientos por lado con una misma referencia causaban 
 Revalidación posterior: **44 tests aprobados y 0 fallidos**, suite anterior aprobada, **53 grupos de comprobaciones de navegador aprobados**, enlaces de las 13 páginas correctos y barrido de confidencialidad sin hallazgos. Sin funcionalidades nuevas. Se prepara únicamente el commit local autorizado, sin push ni publicación.
 
 Los resultados del navegador se guardan localmente en `auditoria-local/browser-results.json` (excluido de Git). El test HTTP levanta y cierra su propio servidor estático en un subdirectorio; ninguna prueba verifica infraestructura productiva.
+
+## Presentación final — 29/11/2026
+
+LG-007 incorpora tres capturas originales de Power BI Desktop (556.516 bytes), galería responsive y textos que distinguen el PBIP validado del dashboard JavaScript. Se conservaron las otras once fichas y todos los motores. Catálogo, tarjeta y generador coherentes.
+
+Verificación local en Edge: 13 páginas a 1440/800/390 px, una interacción y reinicio por cada demo, filtros/menú móvil/fotografía de la landing; 52 comprobaciones aprobadas, sin errores JS/HTTP. Revisión focal de la galería: 7 comprobaciones adicionales y revisión visual de escritorio/móvil tras esperar la decodificación. Enlaces internos correctos; sintaxis del generador y diff correctos. La heurística de confidencialidad exige revisión manual de los tres PNG: completada mediante inspección visual, hashes originales y ausencia de metadatos de texto/EXIF; sin hallazgos de texto. Sin nuevas dependencias, cambios de cálculos ni acceso al PBIP. Evidencia local excluida de Git en auditoria-local/.

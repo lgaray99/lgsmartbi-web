@@ -1,0 +1,12 @@
+/* Presentación de capturas reales; estilos limitados a LG-007. */
+.powerbi-gallery { margin-bottom: 24px; }
+.powerbi-gallery-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.powerbi-gallery-grid figure { min-width: 0; margin: 0; background: #08111F; border: 1px solid var(--portfolio-line); border-radius: 7px; overflow: hidden; }
+.powerbi-gallery-grid figure:first-child { grid-column: 1 / -1; }
+.powerbi-gallery-grid a { display: block; }
+.powerbi-gallery-grid a:focus-visible { outline: 3px solid #39A9DB; outline-offset: -3px; }
+.powerbi-gallery-grid img { display: block; width: 100%; height: auto; }
+.powerbi-gallery-grid figcaption { padding: 10px 12px; }
+.powerbi-gallery-grid h3 { margin: 0 0 4px; font-size: .9rem; }
+.powerbi-gallery-grid figcaption p { margin: 0; font-size: .8rem; }
+@media (max-width: 700px) { .powerbi-gallery-grid { grid-template-columns: 1fr; } }

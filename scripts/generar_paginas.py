@@ -17,6 +17,17 @@ def status_link(p):
     if p['type']=='simulation': return 'Ver simulación', f'proyectos/{p["slug"]}.html#demostracion'
     return '', ''
 
+def report_gallery(p):
+    if not p.get('reportGallery'): return ''
+    figures = ''.join(f'<figure><a href="../assets/images/lg-007-powerbi/{esc(v["file"])}" target="_blank" rel="noopener" aria-label="Abrir captura completa: {esc(v["title"])}"><img src="../assets/images/lg-007-powerbi/{esc(v["file"])}" alt="Power BI Desktop: {esc(v["title"])} de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>{esc(v["title"])}</h3><p>{esc(v["description"])}</p></figcaption></figure>' for v in p['reportGallery'])
+    return f'''<section id="informe-powerbi" class="case-card powerbi-gallery" aria-labelledby="powerbi-title">
+            <h2 id="powerbi-title">Informe real de Power BI Desktop</h2>
+            <p>Capturas del informe PBIP de DemoComercial S.A., desarrollado con datos completamente sintéticos de 2023–2025 y validado funcionalmente el 28/11/2026. Sus 18 medidas DAX se contrastaron con 126 resultados de referencia.</p>
+            <p class="demo-small">Las tres páginas muestran 2025. Abrí cada imagen para verla completa. Son capturas del informe local; debajo podés probar el dashboard JavaScript independiente. Ambos utilizan datasets distintos, por lo que sus totales no son comparables.</p>
+            <div class="powerbi-gallery-grid">{figures}</div>
+        </section>'''
+
+
 def card(p):
     action, href = status_link(p)
     return f'''<article class="project-card" data-category="{esc(p['category'])}">
@@ -68,6 +79,7 @@ for p in projects:
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+    {'<link rel="stylesheet" href="../assets/css/lg007-gallery.css">' if p.get("reportGallery") else ""}
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -95,6 +107,7 @@ for p in projects:
                 <section class="case-card"><h2>Alcance y límites</h2><p>{esc(p['limitations'])}</p></section>
             </aside>
         </div>
+        {report_gallery(p)}
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">{action} — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>

@@ -24,7 +24,7 @@ Abrir `http://127.0.0.1:8765/`. Los motores no usan APIs ni credenciales. Inter 
 | LG-004 | Eventos de archivos, firmas, cola, errores y bajas en memoria | Simulador determinista; no lee Parquet |
 | LG-005 | ETL, auditoría por entrada y upserts incrementales por versión | Funcional; snapshot por pestaña |
 | LG-006 | Estrella, dimensiones, claves, consultas y SQL/CSV descargables | Funcional en memoria; sin servidor SQL |
-| LG-007 | Ventas, costos, margen, ticket, filtros, SVG y detalle exportable | Dashboard JavaScript; no es Power BI |
+| LG-007 | Ventas, costos, margen, ticket, filtros, SVG y detalle exportable | Capturas de Power BI Desktop validado y dashboard JavaScript independiente |
 | LG-008 | BOM multinivel, unidades, consumos y faltantes | Funcional; sin stock real ni mermas |
 | LG-009 | Cupones, comisión, retención, neto, corte y vencimientos | Funcional; tasas/plazos didácticos |
 | LG-010 | Cinco consultas guiadas con evidencia exportable | Reglas funcionales; sin IA/LLM |
@@ -45,7 +45,7 @@ Empresa ficticia **DemoComercial S.A.**; PYG enteros, sin impuestos ni descuento
 - Conciliación: cada fila se utiliza una vez. Referencias repetidas idénticas se apartan; uno a varios solo admite una combinación inequívoca entre hasta diez candidatos.
 - CSV: UTF-8, coma/punto y coma/tabulación, hasta 1 MiB y 20.000 registros; códigos y vacíos conservados como texto. Transformaciones y exclusiones opcionales. Protección de fórmulas por defecto, desactivable explícitamente. CSV no almacena tipos de Excel.
 
-`downloads/` contiene cinco tablas CSV simples, el origen JSON, modelo PostgreSQL con datos, consultas, ejemplos DAX, una función Power Query y guía de reproducción. El SQL se probó en PostgreSQL WASM (PGlite), sin servidor ni credenciales. **No existe PBIX/PBIP creado y validado; DAX/M no se ejecutaron en Power BI Desktop.**
+`downloads/` contiene cinco tablas CSV simples, el origen JSON, modelo PostgreSQL con datos, consultas, ejemplos DAX, una función Power Query y guía de reproducción. El SQL se probó en PostgreSQL WASM (PGlite), sin servidor ni credenciales. Estos ejemplos descargables pertenecen a la demo JavaScript. LG-007 incluye además tres capturas de un PBIP independiente, validado en Power BI Desktop el 28/11/2026 con datos sintéticos y 126 resultados reales contrastados. El PBIP permanece fuera del repositorio; no se publica en Power BI Service.
 
 ## Mantenimiento
 

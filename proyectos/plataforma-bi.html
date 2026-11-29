@@ -3,12 +3,13 @@
 <head>
     <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#08111F">
-    <meta name="description" content="Analiza ventas, costos, margen y ticket con cinco dimensiones filtrables y controles de integridad.">
+    <meta name="description" content="Informe comercial real en Power BI Desktop y dashboard JavaScript con filtros, indicadores y datos sintéticos.">
     <title>LG-007 · Plataforma integral BI y Power BI | LG Smart BI</title>
     <link rel="icon" href="../assets/logo/logo-placeholder.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+    <link rel="stylesheet" href="../assets/css/lg007-gallery.css">
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -20,22 +21,28 @@
         <section class="case-hero" aria-labelledby="case-title">
             <span class="project-code">LG-007 / Business Intelligence</span>
             <h1 id="case-title">Plataforma integral BI y Power BI</h1>
-            <p class="case-lead">Analiza ventas, costos, margen y ticket con cinco dimensiones filtrables y controles de integridad.</p>
-            <span class="status-tag functional">Dashboard JavaScript funcional; no es Power BI</span>
-            <div class="case-tags"><span>Power BI / DAX (experiencia)</span><span>SQL Server (arquitectura)</span><span>Python (arquitectura)</span><span>PostgreSQL (arquitectura)</span><span>Windows Server (arquitectura)</span><span>JavaScript (demo)</span></div>
+            <p class="case-lead">Informe comercial real en Power BI Desktop y dashboard JavaScript con filtros, indicadores y datos sintéticos.</p>
+            <span class="status-tag functional">Power BI Desktop validado · Demo JavaScript</span>
+            <div class="case-tags"><span>Power BI Desktop</span><span>DAX</span><span>Power Query M</span><span>Python (validación)</span><span>JavaScript (demo)</span></div>
         </section>
         <img class="case-illustration" src="../assets/images/lg-007.svg" alt="Arquitectura ilustrativa de Plataforma integral BI y Power BI" width="520" height="248">
         <div class="case-grid">
             <div class="case-main">
                 <section class="case-card"><h2>Problema empresarial</h2><p>La dirección necesita integrar y analizar información de múltiples sistemas con indicadores estables.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Motor analítico JavaScript sobre líneas válidas del ETL compartido; filtros combinados, gráficos SVG, detalle exportable y ejemplos de modelo estrella, DAX y Power Query.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>SQL Server (conceptual)</span><b aria-hidden="true">→</b><span>Python ETL (conceptual)</span><b aria-hidden="true">→</b><span>PostgreSQL DW (conceptual)</span><b aria-hidden="true">→</b><span>Power BI (conceptual)</span></div></section>
+                <section class="case-card"><h2>Solución técnica</h2><p>Informe PBIP con modelo estrella, Power Query y 18 medidas DAX, validado funcionalmente en Desktop. La demo JavaScript conserva filtros, gráficos y exportación sobre el ETL compartido.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>CSV sintéticos</span><b aria-hidden="true">→</b><span>Power Query M</span><b aria-hidden="true">→</b><span>Modelo estrella y DAX</span><b aria-hidden="true">→</b><span>Power BI Desktop</span></div></section>
             </div>
             <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Experiencia visual navegable</li><li>Narrativa de arquitectura</li><li>Interacción con filtros</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>Dashboard estático ejecutable con datos sintéticos. Sin Power BI Service ni archivo PBIX/PBIP validado. DAX y M se entregan como ejemplos pendientes de ejecución en Desktop.</p></section>
+                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Análisis comercial y de rentabilidad</li><li>Indicadores contrastados con referencias independientes</li><li>Exploración interactiva de datos sintéticos</li></ul></section>
+                <section class="case-card"><h2>Alcance y límites</h2><p>Las capturas corresponden a un PBIP local validado el 28/11/2026; no hay publicación en Power BI Service ni informe embebido. El dashboard del navegador es una demo JavaScript independiente, con su propio dataset. Las descargas DAX/M de la demo son ejemplos didácticos, no el proyecto PBIP validado.</p></section>
             </aside>
         </div>
+        <section id="informe-powerbi" class="case-card powerbi-gallery" aria-labelledby="powerbi-title">
+            <h2 id="powerbi-title">Informe real de Power BI Desktop</h2>
+            <p>Capturas del informe PBIP de DemoComercial S.A., desarrollado con datos completamente sintéticos de 2023–2025 y validado funcionalmente el 28/11/2026. Sus 18 medidas DAX se contrastaron con 126 resultados de referencia.</p>
+            <p class="demo-small">Las tres páginas muestran 2025. Abrí cada imagen para verla completa. Son capturas del informe local; debajo podés probar el dashboard JavaScript independiente. Ambos utilizan datasets distintos, por lo que sus totales no son comparables.</p>
+            <div class="powerbi-gallery-grid"><figure><a href="../assets/images/lg-007-powerbi/01-resumen-ejecutivo.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Resumen ejecutivo"><img src="../assets/images/lg-007-powerbi/01-resumen-ejecutivo.png" alt="Power BI Desktop: Resumen ejecutivo de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Resumen ejecutivo</h3><p>Ventas, costos, margen y evolución mensual.</p></figcaption></figure><figure><a href="../assets/images/lg-007-powerbi/02-analisis-comercial.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Análisis comercial"><img src="../assets/images/lg-007-powerbi/02-analisis-comercial.png" alt="Power BI Desktop: Análisis comercial de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Análisis comercial</h3><p>Productos, clientes y sucursales.</p></figcaption></figure><figure><a href="../assets/images/lg-007-powerbi/03-rentabilidad.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Rentabilidad"><img src="../assets/images/lg-007-powerbi/03-rentabilidad.png" alt="Power BI Desktop: Rentabilidad de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Rentabilidad</h3><p>Márgenes, costos y comparación interanual.</p></figcaption></figure></div>
+        </section>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Demostración funcional — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>

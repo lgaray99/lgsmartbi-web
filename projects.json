@@ -176,30 +176,46 @@
     "title": "Plataforma integral BI y Power BI",
     "category": "Business Intelligence",
     "type": "functional",
-    "status": "Dashboard JavaScript funcional; no es Power BI",
-    "summary": "Analiza ventas, costos, margen y ticket con cinco dimensiones filtrables y controles de integridad.",
+    "status": "Power BI Desktop validado · Demo JavaScript",
+    "summary": "Informe comercial real en Power BI Desktop y dashboard JavaScript con filtros, indicadores y datos sintéticos.",
     "problem": "La dirección necesita integrar y analizar información de múltiples sistemas con indicadores estables.",
-    "solution": "Motor analítico JavaScript sobre líneas válidas del ETL compartido; filtros combinados, gráficos SVG, detalle exportable y ejemplos de modelo estrella, DAX y Power Query.",
+    "solution": "Informe PBIP con modelo estrella, Power Query y 18 medidas DAX, validado funcionalmente en Desktop. La demo JavaScript conserva filtros, gráficos y exportación sobre el ETL compartido.",
     "architecture": [
-      "SQL Server (conceptual)",
-      "Python ETL (conceptual)",
-      "PostgreSQL DW (conceptual)",
-      "Power BI (conceptual)"
+      "CSV sintéticos",
+      "Power Query M",
+      "Modelo estrella y DAX",
+      "Power BI Desktop"
     ],
     "technologies": [
-      "Power BI / DAX (experiencia)",
-      "SQL Server (arquitectura)",
-      "Python (arquitectura)",
-      "PostgreSQL (arquitectura)",
-      "Windows Server (arquitectura)",
+      "Power BI Desktop",
+      "DAX",
+      "Power Query M",
+      "Python (validación)",
       "JavaScript (demo)"
     ],
     "benefits": [
-      "Experiencia visual navegable",
-      "Narrativa de arquitectura",
-      "Interacción con filtros"
+      "Análisis comercial y de rentabilidad",
+      "Indicadores contrastados con referencias independientes",
+      "Exploración interactiva de datos sintéticos"
     ],
-    "limitations": "Dashboard estático ejecutable con datos sintéticos. Sin Power BI Service ni archivo PBIX/PBIP validado. DAX y M se entregan como ejemplos pendientes de ejecución en Desktop."
+    "limitations": "Las capturas corresponden a un PBIP local validado el 28/11/2026; no hay publicación en Power BI Service ni informe embebido. El dashboard del navegador es una demo JavaScript independiente, con su propio dataset. Las descargas DAX/M de la demo son ejemplos didácticos, no el proyecto PBIP validado.",
+    "reportGallery": [
+      {
+        "file": "01-resumen-ejecutivo.png",
+        "title": "Resumen ejecutivo",
+        "description": "Ventas, costos, margen y evolución mensual."
+      },
+      {
+        "file": "02-analisis-comercial.png",
+        "title": "Análisis comercial",
+        "description": "Productos, clientes y sucursales."
+      },
+      {
+        "file": "03-rentabilidad.png",
+        "title": "Rentabilidad",
+        "description": "Márgenes, costos y comparación interanual."
+      }
+    ]
   },
   {
     "id": "LG-008",
