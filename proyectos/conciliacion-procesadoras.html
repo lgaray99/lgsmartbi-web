@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,30 +19,40 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-009 / Finanzas</span>
-            <h1 id="case-title">Conciliación de procesadoras</h1>
-            <p class="case-lead">Concilia ventas y liquidaciones con comisión, retención, neto y vencimientos sintéticos configurables.</p>
-            <span class="status-tag functional">Conciliación funcional de movimientos sintéticos</span>
-            <div class="case-tags"><span>JavaScript</span><span>Reglas de conciliación</span><span>Pagos electrónicos</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-009.svg" alt="Arquitectura ilustrativa de Conciliación de procesadoras" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>Las ventas con tarjetas pueden liquidarse en momentos distintos, con comisiones, diferencias o ausencias de acreditación.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Cálculos monetarios enteros con redondeo por operación, tasas en puntos básicos, fecha de corte y estados auditables por cupón.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>Ventas sintéticas</span><b aria-hidden="true">→</b><span>Liquidaciones sintéticas</span><b aria-hidden="true">→</b><span>Cruce y comisión</span><b aria-hidden="true">→</b><span>Excepciones</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-009 / Finanzas</span>
+                <h1 id="case-title">Conciliación de procesadoras</h1>
+                <p class="case-lead">Revisá si las ventas con tarjeta se liquidaron correctamente.</p>
+                <div class="case-actions">
+                    <span class="status-tag functional">Conciliación funcional de movimientos sintéticos</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Detección de liquidaciones faltantes</li><li>Comprobación de comisiones</li><li>Separación de eventos</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>Tasas y plazos didácticos, sin condiciones fiscales o contractuales reales. Usa días calendario. No accede a procesadoras, bancos o ventas reales.</p></section>
-            </aside>
+            <img class="case-illustration" src="../assets/images/lg-009.svg" alt="Esquema ilustrativo de Conciliación de procesadoras" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>Las ventas pueden acreditarse en fechas distintas, con comisiones o importes que no coinciden.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Compara ventas y liquidaciones, calcula comisiones y clasifica pendientes y diferencias.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Priorizá liquidaciones faltantes y revisá las comisiones aplicadas.</p></section>
         </div>
+        <p class="case-scope">Tasas y plazos didácticos; sin acceso a procesadoras, bancos ni ventas reales.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>JavaScript</span><span>Reglas de conciliación</span><span>Pagos electrónicos</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>Ventas sintéticas</span><b aria-hidden="true">→</b><span>Liquidaciones sintéticas</span><b aria-hidden="true">→</b><span>Cruce y comisión</span><b aria-hidden="true">→</b><span>Excepciones</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>Las ventas con tarjetas pueden liquidarse en momentos distintos, con comisiones, diferencias o ausencias de acreditación.</p><p>Cálculos monetarios enteros con redondeo por operación, tasas en puntos básicos, fecha de corte y estados auditables por cupón.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Detección de liquidaciones faltantes</li><li>Comprobación de comisiones</li><li>Separación de eventos</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>Tasas y plazos didácticos, sin condiciones fiscales o contractuales reales. Usa días calendario. No accede a procesadoras, bancos o ventas reales.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Demostración funcional — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-009"><p>Cargando demostración local…</p></div>
         </section>
+
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject=LG-009%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>

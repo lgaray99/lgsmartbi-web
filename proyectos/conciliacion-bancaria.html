@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,30 +19,40 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-001 / Finanzas</span>
-            <h1 id="case-title">Conciliación bancaria automatizada</h1>
-            <p class="case-lead">Identifica coincidencias, diferencias y operaciones pendientes entre movimientos bancarios y registros administrativos.</p>
-            <span class="status-tag functional">Demostración funcional con datos sintéticos</span>
-            <div class="case-tags"><span>JavaScript</span><span>Reglas de conciliación</span><span>HTML</span><span>CSS</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-001.svg" alt="Arquitectura ilustrativa de Conciliación bancaria automatizada" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>Las diferencias entre extractos bancarios y registros internos requieren revisiones manuales y pueden ocultar movimientos faltantes o importes incorrectos.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Motor JavaScript independiente con PYG enteros, tolerancias de fecha e importe, duplicados y coincidencias uno a varios únicamente cuando una combinación cumple las reglas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>Movimientos ficticios</span><b aria-hidden="true">→</b><span>Normalización</span><b aria-hidden="true">→</b><span>Reglas de conciliación</span><b aria-hidden="true">→</b><span>Excepciones</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-001 / Finanzas</span>
+                <h1 id="case-title">Conciliación bancaria automatizada</h1>
+                <p class="case-lead">Compará el banco con tus registros y encontrá diferencias.</p>
+                <div class="case-actions">
+                    <span class="status-tag functional">Demostración funcional con datos sintéticos</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Priorización de excepciones</li><li>Mayor trazabilidad conceptual</li><li>Criterios de coincidencia auditables</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>No consulta bancos ni modifica movimientos. Escenarios sintéticos y estados en memoria. Conserva la edición CSV previa; el formato sin fechas no permite verificar diferencias temporales. La demo bancaria privada anterior no estaba disponible en este checkout.</p></section>
-            </aside>
+            <img class="case-illustration" src="../assets/images/lg-001.svg" alt="Esquema ilustrativo de Conciliación bancaria automatizada" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>Revisar extractos y registros a mano dificulta detectar movimientos faltantes o importes incorrectos.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Compara ambos registros y separa coincidencias, diferencias y movimientos pendientes.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Concentrá la revisión en las diferencias y consultá los criterios de coincidencia.</p></section>
         </div>
+        <p class="case-scope">Datos sintéticos; no se conecta a bancos ni modifica movimientos.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>JavaScript</span><span>Reglas de conciliación</span><span>HTML</span><span>CSS</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>Movimientos ficticios</span><b aria-hidden="true">→</b><span>Normalización</span><b aria-hidden="true">→</b><span>Reglas de conciliación</span><b aria-hidden="true">→</b><span>Excepciones</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>Las diferencias entre extractos bancarios y registros internos requieren revisiones manuales y pueden ocultar movimientos faltantes o importes incorrectos.</p><p>Motor JavaScript independiente con PYG enteros, tolerancias de fecha e importe, duplicados y coincidencias uno a varios únicamente cuando una combinación cumple las reglas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Priorización de excepciones</li><li>Mayor trazabilidad conceptual</li><li>Criterios de coincidencia auditables</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>No consulta bancos ni modifica movimientos. Escenarios sintéticos y estados en memoria. Conserva la edición CSV previa; el formato sin fechas no permite verificar diferencias temporales. La demo bancaria privada anterior no estaba disponible en este checkout.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Demostración funcional — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-001"><p>Cargando demostración local…</p></div>
         </section>
+
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject=LG-001%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>

@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,30 +19,40 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-010 / IA y datos</span>
-            <h1 id="case-title">Inteligencia artificial aplicada a datos</h1>
-            <p class="case-lead">Ejecuta consultas permitidas sobre ventas y márgenes, muestra su evidencia y explica una arquitectura futura con LLM.</p>
-            <span class="status-tag functional">Consultas guiadas funcionales; sin IA ni LLM</span>
-            <div class="case-tags"><span>LLM (conceptual)</span><span>MCP (conceptual)</span><span>SQL (conceptual)</span><span>JavaScript (demo)</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-010.svg" alt="Arquitectura ilustrativa de Inteligencia artificial aplicada a datos" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>Los usuarios de negocio desean formular preguntas sobre datos sin escribir consultas SQL.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Cinco reglas analíticas JavaScript con filtros y evidencia exportable sobre los mismos hechos de LG-005/006/007; sin respuestas generativas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>Pregunta</span><b aria-hidden="true">→</b><span>Control de acceso (conceptual)</span><b aria-hidden="true">→</b><span>Consulta permitida</span><b aria-hidden="true">→</b><span>Respuesta ilustrativa</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-010 / IA y datos</span>
+                <h1 id="case-title">Inteligencia artificial aplicada a datos</h1>
+                <p class="case-lead">Consultá ventas y márgenes con preguntas predefinidas.</p>
+                <div class="case-actions">
+                    <span class="status-tag functional">Consultas guiadas funcionales; sin IA ni LLM</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Exploración de casos de uso</li><li>Exposición de controles necesarios</li><li>Separación clara de simulación e IA real</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>No usa IA, no interpreta preguntas libres y no consulta SQL ni servicios externos. Una implementación real con LLM requeriría identidad, herramientas de solo lectura, permisos y evaluación.</p></section>
-            </aside>
+            <img class="case-illustration" src="../assets/images/lg-010.svg" alt="Esquema ilustrativo de Inteligencia artificial aplicada a datos" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>Los usuarios de negocio necesitan consultar datos sin escribir consultas técnicas.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Ofrece cinco consultas predefinidas y muestra los datos que respaldan cada respuesta.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Explorá respuestas verificables y los límites de una futura solución con IA.</p></section>
         </div>
+        <p class="case-scope">No utiliza IA ni admite preguntas libres. Las consultas operan sobre datos sintéticos en el navegador.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>LLM (conceptual)</span><span>MCP (conceptual)</span><span>SQL (conceptual)</span><span>JavaScript (demo)</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>Pregunta</span><b aria-hidden="true">→</b><span>Control de acceso (conceptual)</span><b aria-hidden="true">→</b><span>Consulta permitida</span><b aria-hidden="true">→</b><span>Respuesta ilustrativa</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>Los usuarios de negocio desean formular preguntas sobre datos sin escribir consultas SQL.</p><p>Cinco reglas analíticas JavaScript con filtros y evidencia exportable sobre los mismos hechos de LG-005/006/007; sin respuestas generativas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Exploración de casos de uso</li><li>Exposición de controles necesarios</li><li>Separación clara de simulación e IA real</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>No usa IA, no interpreta preguntas libres y no consulta SQL ni servicios externos. Una implementación real con LLM requeriría identidad, herramientas de solo lectura, permisos y evaluación.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Demostración funcional — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-010"><p>Cargando demostración local…</p></div>
         </section>
+
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject=LG-010%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>

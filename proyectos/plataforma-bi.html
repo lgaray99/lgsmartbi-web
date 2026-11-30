@@ -19,35 +19,44 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-007 / Business Intelligence</span>
-            <h1 id="case-title">Plataforma integral BI y Power BI</h1>
-            <p class="case-lead">Informe comercial real en Power BI Desktop y dashboard JavaScript con filtros, indicadores y datos sintéticos.</p>
-            <span class="status-tag functional">Power BI Desktop validado · Demo JavaScript</span>
-            <div class="case-tags"><span>Power BI Desktop</span><span>DAX</span><span>Power Query M</span><span>Python (validación)</span><span>JavaScript (demo)</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-007.svg" alt="Arquitectura ilustrativa de Plataforma integral BI y Power BI" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>La dirección necesita integrar y analizar información de múltiples sistemas con indicadores estables.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Informe PBIP con modelo estrella, Power Query y 18 medidas DAX, validado funcionalmente en Desktop. La demo JavaScript conserva filtros, gráficos y exportación sobre el ETL compartido.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>CSV sintéticos</span><b aria-hidden="true">→</b><span>Power Query M</span><b aria-hidden="true">→</b><span>Modelo estrella y DAX</span><b aria-hidden="true">→</b><span>Power BI Desktop</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-007 / Business Intelligence</span>
+                <h1 id="case-title">Plataforma integral BI y Power BI</h1>
+                <p class="case-lead">Explorá ventas, márgenes y rentabilidad desde una misma vista.</p>
+                <div class="case-actions">
+                    <span class="status-tag functional">Power BI Desktop validado · Demo JavaScript</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+                    <a class="case-gallery-link" href="#informe-powerbi">Ver capturas de Power BI</a>
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Análisis comercial y de rentabilidad</li><li>Indicadores contrastados con referencias independientes</li><li>Exploración interactiva de datos sintéticos</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>Las capturas corresponden a un PBIP local validado el 28/11/2026; no hay publicación en Power BI Service ni informe embebido. El dashboard del navegador es una demo JavaScript independiente, con su propio dataset. Las descargas DAX/M de la demo son ejemplos didácticos, no el proyecto PBIP validado.</p></section>
-            </aside>
-        </div>
-        <section id="informe-powerbi" class="case-card powerbi-gallery" aria-labelledby="powerbi-title">
-            <h2 id="powerbi-title">Informe real de Power BI Desktop</h2>
-            <p>Capturas del informe PBIP de DemoComercial S.A., desarrollado con datos completamente sintéticos de 2023–2025 y validado funcionalmente el 28/11/2026. Sus 18 medidas DAX se contrastaron con 126 resultados de referencia.</p>
-            <p class="demo-small">Las tres páginas muestran 2025. Abrí cada imagen para verla completa. Son capturas del informe local; debajo podés probar el dashboard JavaScript independiente. Ambos utilizan datasets distintos, por lo que sus totales no son comparables.</p>
-            <div class="powerbi-gallery-grid"><figure><a href="../assets/images/lg-007-powerbi/01-resumen-ejecutivo.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Resumen ejecutivo"><img src="../assets/images/lg-007-powerbi/01-resumen-ejecutivo.png" alt="Power BI Desktop: Resumen ejecutivo de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Resumen ejecutivo</h3><p>Ventas, costos, margen y evolución mensual.</p></figcaption></figure><figure><a href="../assets/images/lg-007-powerbi/02-analisis-comercial.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Análisis comercial"><img src="../assets/images/lg-007-powerbi/02-analisis-comercial.png" alt="Power BI Desktop: Análisis comercial de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Análisis comercial</h3><p>Productos, clientes y sucursales.</p></figcaption></figure><figure><a href="../assets/images/lg-007-powerbi/03-rentabilidad.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Rentabilidad"><img src="../assets/images/lg-007-powerbi/03-rentabilidad.png" alt="Power BI Desktop: Rentabilidad de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Rentabilidad</h3><p>Márgenes, costos y comparación interanual.</p></figcaption></figure></div>
+            <img class="case-illustration" src="../assets/images/lg-007.svg" alt="Esquema ilustrativo de Plataforma integral BI y Power BI" width="520" height="248">
         </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>La dirección necesita reunir información comercial y analizarla con indicadores confiables.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Combina un informe real de Power BI Desktop con una demo web independiente para explorar datos.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Analizá ventas y rentabilidad con filtros e indicadores contrastados con referencias.</p></section>
+        </div>
+        <p class="case-scope">Las capturas son de Power BI Desktop. La demo JavaScript usa otro dataset; no hay informe embebido ni publicación en Power BI Service.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>Power BI Desktop</span><span>DAX</span><span>Power Query M</span><span>Python (validación)</span><span>JavaScript (demo)</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>CSV sintéticos</span><b aria-hidden="true">→</b><span>Power Query M</span><b aria-hidden="true">→</b><span>Modelo estrella y DAX</span><b aria-hidden="true">→</b><span>Power BI Desktop</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>La dirección necesita integrar y analizar información de múltiples sistemas con indicadores estables.</p><p>Informe PBIP con modelo estrella, Power Query y 18 medidas DAX, validado funcionalmente en Desktop. La demo JavaScript conserva filtros, gráficos y exportación sobre el ETL compartido.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Análisis comercial y de rentabilidad</li><li>Indicadores contrastados con referencias independientes</li><li>Exploración interactiva de datos sintéticos</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>Las capturas corresponden a un PBIP local validado el 28/11/2026; no hay publicación en Power BI Service ni informe embebido. El dashboard del navegador es una demo JavaScript independiente, con su propio dataset. Las descargas DAX/M de la demo son ejemplos didácticos, no el proyecto PBIP validado.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Demostración funcional — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-007"><p>Cargando demostración local…</p></div>
+        </section>
+        <section id="informe-powerbi" class="case-card powerbi-gallery" aria-labelledby="powerbi-title">
+            <h2 id="powerbi-title">Informe real de Power BI Desktop</h2>
+            <p>Capturas del informe PBIP de DemoComercial S.A., desarrollado con datos completamente sintéticos de 2023–2025 y validado funcionalmente el 28/11/2026. Sus 18 medidas DAX se contrastaron con 126 resultados de referencia.</p>
+            <p class="demo-small">Las tres páginas muestran 2025. Abrí cada imagen para verla completa. Son capturas del informe local; en esta página podés probar el dashboard JavaScript independiente. Ambos utilizan datasets distintos, por lo que sus totales no son comparables.</p>
+            <div class="powerbi-gallery-grid"><figure><a href="../assets/images/lg-007-powerbi/01-resumen-ejecutivo.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Resumen ejecutivo"><img src="../assets/images/lg-007-powerbi/01-resumen-ejecutivo.png" alt="Power BI Desktop: Resumen ejecutivo de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Resumen ejecutivo</h3><p>Ventas, costos, margen y evolución mensual.</p></figcaption></figure><figure><a href="../assets/images/lg-007-powerbi/02-analisis-comercial.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Análisis comercial"><img src="../assets/images/lg-007-powerbi/02-analisis-comercial.png" alt="Power BI Desktop: Análisis comercial de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Análisis comercial</h3><p>Productos, clientes y sucursales.</p></figcaption></figure><figure><a href="../assets/images/lg-007-powerbi/03-rentabilidad.png" target="_blank" rel="noopener" aria-label="Abrir captura completa: Rentabilidad"><img src="../assets/images/lg-007-powerbi/03-rentabilidad.png" alt="Power BI Desktop: Rentabilidad de DemoComercial S.A., año 2025, datos sintéticos" width="2400" height="1171" loading="lazy" decoding="async"></a><figcaption><h3>Rentabilidad</h3><p>Márgenes, costos y comparación interanual.</p></figcaption></figure></div>
         </section>
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>

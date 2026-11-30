@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,30 +19,40 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-004 / Data Engineering</span>
-            <h1 id="case-title">Monitor incremental de archivos Parquet</h1>
-            <p class="case-lead">Detecta altas, modificaciones y bajas sintéticas mediante firmas, evita reprocesos y confirma salidas solo después de un éxito.</p>
-            <span class="status-tag simulation">Simulación interactiva de eventos</span>
-            <div class="case-tags"><span>Python (arquitectura)</span><span>Parquet</span><span>Eventos</span><span>Hash</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-004.svg" alt="Arquitectura ilustrativa de Monitor incremental de archivos Parquet" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>El reprocesamiento innecesario y la falta de trazabilidad provocan cargas redundantes y errores operativos.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Motor determinista de eventos y cola con estados obsoletos, reintentos, idempotencia y materializado en memoria.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>Eventos sintéticos</span><b aria-hidden="true">→</b><span>Firmas de versión</span><b aria-hidden="true">→</b><span>Cola incremental</span><b aria-hidden="true">→</b><span>Estado materializado</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-004 / Data Engineering</span>
+                <h1 id="case-title">Monitor incremental de archivos Parquet</h1>
+                <p class="case-lead">Explorá cómo procesar solo los archivos que cambiaron.</p>
+                <div class="case-actions">
+                    <span class="status-tag simulation">Simulación interactiva de eventos</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Explicación de la estrategia incremental</li><li>Distinción entre cambios y revisiones periódicas</li><li>Visibilidad de dependencias</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>No observa carpetas ni lee Parquet. Firmas y metadatos se modelan en JavaScript; las bajas solo afectan el estado en memoria, sin borrar archivos reales.</p></section>
-            </aside>
+            <img class="case-illustration" src="../assets/images/lg-004.svg" alt="Esquema ilustrativo de Monitor incremental de archivos Parquet" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>Procesar los mismos archivos varias veces genera cargas redundantes y dificulta seguir los cambios.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Simula la detección de cambios y su procesamiento, con reintentos y control de versiones.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Entendé qué cambios se procesan y cómo se evitan cargas repetidas.</p></section>
         </div>
+        <p class="case-scope">Simulación: no observa carpetas, no lee Parquet ni borra archivos reales.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>Python (arquitectura)</span><span>Parquet</span><span>Eventos</span><span>Hash</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>Eventos sintéticos</span><b aria-hidden="true">→</b><span>Firmas de versión</span><b aria-hidden="true">→</b><span>Cola incremental</span><b aria-hidden="true">→</b><span>Estado materializado</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>El reprocesamiento innecesario y la falta de trazabilidad provocan cargas redundantes y errores operativos.</p><p>Motor determinista de eventos y cola con estados obsoletos, reintentos, idempotencia y materializado en memoria.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Explicación de la estrategia incremental</li><li>Distinción entre cambios y revisiones periódicas</li><li>Visibilidad de dependencias</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>No observa carpetas ni lee Parquet. Firmas y metadatos se modelan en JavaScript; las bajas solo afectan el estado en memoria, sin borrar archivos reales.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Simulación interactiva — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-004"><p>Cargando demostración local…</p></div>
         </section>
+
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject=LG-004%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>

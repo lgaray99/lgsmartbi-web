@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,30 +19,40 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-006 / Data Engineering</span>
-            <h1 id="case-title">Data Warehouse comercial</h1>
-            <p class="case-lead">Explora un esquema estrella coherente, sus claves y agregaciones; descarga CSV y SQL reproducible en PostgreSQL.</p>
-            <span class="status-tag functional">Consultas analíticas funcionales con datos sintéticos</span>
-            <div class="case-tags"><span>PostgreSQL (arquitectura)</span><span>SQL</span><span>Modelo estrella</span><span>JavaScript (demo)</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-006.svg" alt="Arquitectura ilustrativa de Data Warehouse comercial" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>Los reportes lentos y los cálculos inconsistentes aparecen cuando cada área interpreta por separado datos operativos.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Hechos derivados de LG-005 y cuatro dimensiones conformadas, relaciones 1:* verificadas y agregaciones ejecutadas en JavaScript. SQL independiente validado con PostgreSQL WASM de pruebas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>Fuentes operativas</span><b aria-hidden="true">→</b><span>Staging</span><b aria-hidden="true">→</b><span>Hechos y dimensiones</span><b aria-hidden="true">→</b><span>Indicadores</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-006 / Data Engineering</span>
+                <h1 id="case-title">Data Warehouse comercial</h1>
+                <p class="case-lead">Explorá un modelo común para analizar ventas y márgenes.</p>
+                <div class="case-actions">
+                    <span class="status-tag functional">Consultas analíticas funcionales con datos sintéticos</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Modelo comprensible</li><li>Indicadores consistentes de ejemplo</li><li>Separación entre capas</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>El navegador no se conecta a PostgreSQL. Se entrega un script para base local de demostración; no se validó una instalación PostgreSQL nativa ni la operación productiva.</p></section>
-            </aside>
+            <img class="case-illustration" src="../assets/images/lg-006.svg" alt="Esquema ilustrativo de Data Warehouse comercial" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>Cada área puede calcular los indicadores de forma distinta al usar datos por separado.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Organiza las ventas de ejemplo por productos, clientes, sucursales y fechas en un modelo común.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Revisá indicadores con criterios consistentes y trazables.</p></section>
         </div>
+        <p class="case-scope">Modelo de demostración; el navegador no se conecta a PostgreSQL ni a sistemas productivos.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>PostgreSQL (arquitectura)</span><span>SQL</span><span>Modelo estrella</span><span>JavaScript (demo)</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>Fuentes operativas</span><b aria-hidden="true">→</b><span>Staging</span><b aria-hidden="true">→</b><span>Hechos y dimensiones</span><b aria-hidden="true">→</b><span>Indicadores</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>Los reportes lentos y los cálculos inconsistentes aparecen cuando cada área interpreta por separado datos operativos.</p><p>Hechos derivados de LG-005 y cuatro dimensiones conformadas, relaciones 1:* verificadas y agregaciones ejecutadas en JavaScript. SQL independiente validado con PostgreSQL WASM de pruebas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Modelo comprensible</li><li>Indicadores consistentes de ejemplo</li><li>Separación entre capas</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>El navegador no se conecta a PostgreSQL. Se entrega un script para base local de demostración; no se validó una instalación PostgreSQL nativa ni la operación productiva.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Demostración funcional — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-006"><p>Cargando demostración local…</p></div>
         </section>
+
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject=LG-006%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>

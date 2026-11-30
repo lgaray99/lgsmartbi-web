@@ -23,7 +23,7 @@ def report_gallery(p):
     return f'''<section id="informe-powerbi" class="case-card powerbi-gallery" aria-labelledby="powerbi-title">
             <h2 id="powerbi-title">Informe real de Power BI Desktop</h2>
             <p>Capturas del informe PBIP de DemoComercial S.A., desarrollado con datos completamente sintéticos de 2023–2025 y validado funcionalmente el 28/11/2026. Sus 18 medidas DAX se contrastaron con 126 resultados de referencia.</p>
-            <p class="demo-small">Las tres páginas muestran 2025. Abrí cada imagen para verla completa. Son capturas del informe local; debajo podés probar el dashboard JavaScript independiente. Ambos utilizan datasets distintos, por lo que sus totales no son comparables.</p>
+            <p class="demo-small">Las tres páginas muestran 2025. Abrí cada imagen para verla completa. Son capturas del informe local; en esta página podés probar el dashboard JavaScript independiente. Ambos utilizan datasets distintos, por lo que sus totales no son comparables.</p>
             <div class="powerbi-gallery-grid">{figures}</div>
         </section>'''
 
@@ -52,6 +52,7 @@ a, b = source.index(start) + len(start), source.index(end)
 home.write_text(source[:a] + '\n' + card_markup + '\n                ' + source[b:], encoding='utf-8')
 
 for p in projects:
+    overview = p['overview']
     arch = ''.join(f'<span>{esc(v)}</span>' + ('<b aria-hidden="true">→</b>' if i != len(p['architecture'])-1 else '') for i,v in enumerate(p['architecture']))
     benefits = ''.join(f'<li>{esc(x)}</li>' for x in p['benefits'])
     techs = ''.join(f'<span>{esc(x)}</span>' for x in p['technologies'])
@@ -89,31 +90,40 @@ for p in projects:
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">{esc(p['id'])} / {esc(p['category'])}</span>
-            <h1 id="case-title">{esc(p['title'])}</h1>
-            <p class="case-lead">{esc(p['summary'])}</p>
-            <span class="status-tag {status_class(p)}">{esc(p['status'])}</span>
-            <div class="case-tags">{techs}</div>
-        </section>
-        <img class="case-illustration" src="../{picture(p)}" alt="Arquitectura ilustrativa de {esc(p['title'])}" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>{esc(p['problem'])}</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>{esc(p['solution'])}</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura">{arch}</div></section>
+            <div class="case-intro">
+                <span class="project-code">{esc(p['id'])} / {esc(p['category'])}</span>
+                <h1 id="case-title">{esc(p['title'])}</h1>
+                <p class="case-lead">{esc(overview['lead'])}</p>
+                <div class="case-actions">
+                    <span class="status-tag {status_class(p)}">{esc(p['status'])}</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+                    { '<a class="case-gallery-link" href="#informe-powerbi">Ver capturas de Power BI</a>' if p.get('reportGallery') else '' }
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul>{benefits}</ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>{esc(p['limitations'])}</p></section>
-            </aside>
+            <img class="case-illustration" src="../{picture(p)}" alt="Esquema ilustrativo de {esc(p['title'])}" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>{esc(overview['problem'])}</p></section>
+            <section class="case-card"><h2>Solución</h2><p>{esc(overview['solution'])}</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>{esc(overview['benefit'])}</p></section>
         </div>
-        {report_gallery(p)}
+        <p class="case-scope">{esc(overview['notice'])}</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags">{techs}</div><div class="architecture" aria-label="Etapas de arquitectura">{arch}</div></section>
+                <section><h2>Contexto e implementación</h2><p>{esc(p['problem'])}</p><p>{esc(p['solution'])}</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul>{benefits}</ul></section>
+                <section><h2>Alcance y límites</h2><p>{esc(p['limitations'])}</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">{action} — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="{esc(p['id'])}"><p>Cargando demostración local…</p></div>
         </section>
+        {report_gallery(p)}
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject={esc(p['id'])}%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>
@@ -125,7 +135,7 @@ for p in projects:
 </body>
 </html>
 '''
-    (ROOT/'proyectos'/f'{p["slug"]}.html').write_text(content,encoding='utf-8')
+    (ROOT/'proyectos'/f'{p["slug"]}.html').write_text('\n'.join(line.rstrip() for line in content.splitlines()) + '\n', encoding='utf-8')
     # Cada caso usa un esquema vectorial propio, sin capturas ni recursos de clientes.
     motifs = {
         'LG-001': '<path d="M115 105h80v94h-80z M325 105h80v94h-80z M130 125h50m-50 16h50m-50 16h30m175-32h50m-50 16h50m-50 16h30 M215 150h90m-15-12 15 12-15 12"/><path d="m140 179 9 9 19-22m175 13 9 9 19-22" stroke="#7CD6AA"/>',

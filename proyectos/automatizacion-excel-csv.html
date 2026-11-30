@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,30 +19,40 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-012 / Automatización</span>
-            <h1 id="case-title">Procesamiento CSV para Excel y BI</h1>
-            <p class="case-lead">Carga CSV locales, valida formato, transforma texto de forma explícita y exporta resultados preservando códigos y vacíos.</p>
-            <span class="status-tag functional">Herramienta funcional para CSV en navegador</span>
-            <div class="case-tags"><span>Python / Pandas (arquitectura)</span><span>Excel (arquitectura)</span><span>CSV</span><span>JavaScript (demo)</span><span>Automatización Windows (arquitectura)</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-012.svg" alt="Arquitectura ilustrativa de Procesamiento CSV para Excel y BI" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>La recepción de archivos con diferentes delimitadores puede dificultar cargas y conciliaciones.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Parser CSV UTF-8 con separador configurable, vista previa, validaciones, recorte opcional, deduplicación explícita y protección de fórmulas en las descargas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>CSV local</span><b aria-hidden="true">→</b><span>Lectura en navegador</span><b aria-hidden="true">→</b><span>Normalización</span><b aria-hidden="true">→</b><span>Descarga CSV</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-012 / Automatización</span>
+                <h1 id="case-title">Procesamiento CSV para Excel y BI</h1>
+                <p class="case-lead">Prepará archivos CSV para trabajar en Excel o BI.</p>
+                <div class="case-actions">
+                    <span class="status-tag functional">Herramienta funcional para CSV en navegador</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Procesamiento local</li><li>Archivo descargable</li><li>Conversión visible</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>Solo CSV, hasta 1 MiB y 20.000 registros. No interpreta XLS/XLSX ni macros. Las opciones de exclusión y cambio de texto son explícitas; CSV no conserva tipos de Excel.</p></section>
-            </aside>
+            <img class="case-illustration" src="../assets/images/lg-012.svg" alt="Esquema ilustrativo de Procesamiento CSV para Excel y BI" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>Los archivos con separadores distintos o registros repetidos dificultan las cargas y conciliaciones.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Lee CSV locales, valida el formato y permite elegir las transformaciones antes de descargar.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Obtené un CSV descargable, conservando códigos y campos vacíos.</p></section>
         </div>
+        <p class="case-scope">Solo CSV: hasta 1 MiB y 20.000 registros. No procesa XLS/XLSX ni macros; CSV no conserva tipos de Excel.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>Python / Pandas (arquitectura)</span><span>Excel (arquitectura)</span><span>CSV</span><span>JavaScript (demo)</span><span>Automatización Windows (arquitectura)</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>CSV local</span><b aria-hidden="true">→</b><span>Lectura en navegador</span><b aria-hidden="true">→</b><span>Normalización</span><b aria-hidden="true">→</b><span>Descarga CSV</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>La recepción de archivos con diferentes delimitadores puede dificultar cargas y conciliaciones.</p><p>Parser CSV UTF-8 con separador configurable, vista previa, validaciones, recorte opcional, deduplicación explícita y protección de fórmulas en las descargas.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Procesamiento local</li><li>Archivo descargable</li><li>Conversión visible</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>Solo CSV, hasta 1 MiB y 20.000 registros. No interpreta XLS/XLSX ni macros. Las opciones de exclusión y cambio de texto son explícitas; CSV no conserva tipos de Excel.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Demostración funcional — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-012"><p>Cargando demostración local…</p></div>
         </section>
+
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject=LG-012%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>

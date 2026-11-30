@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="../assets/css/portfolio.css">
+
 </head>
 <body class="case-page">
     <a class="skip-link" href="#main">Saltar al contenido</a>
@@ -18,30 +19,40 @@
     </div></header>
     <main id="main" class="case-container">
         <section class="case-hero" aria-labelledby="case-title">
-            <span class="project-code">LG-003 / Automatización</span>
-            <h1 id="case-title">Automatización ERP con Python y RPA</h1>
-            <p class="case-lead">Recorre una cola de tareas con etapas, errores reproducibles, reintentos configurables y bitácora exportable.</p>
-            <span class="status-tag simulation">Simulador determinista RPA; sin conexión ERP</span>
-            <div class="case-tags"><span>Python (arquitectura)</span><span>RPA</span><span>Automatización Windows</span></div>
-        </section>
-        <img class="case-illustration" src="../assets/images/lg-003.svg" alt="Arquitectura ilustrativa de Automatización ERP con Python y RPA" width="520" height="248">
-        <div class="case-grid">
-            <div class="case-main">
-                <section class="case-card"><h2>Problema empresarial</h2><p>La descarga repetitiva de reportes desde sistemas empresariales consume tiempo y depende de acciones manuales.</p></section>
-                <section class="case-card"><h2>Solución técnica</h2><p>Máquina de estados JavaScript: inicio, obtención, validación y registro; error transitorio recuperable y error permanente con límite de intentos.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
-                <section class="case-card"><h2>Arquitectura</h2><div class="architecture" aria-label="Etapas de arquitectura"><span>Cola sintética</span><b aria-hidden="true">→</b><span>Motor de estados</span><b aria-hidden="true">→</b><span>Validación y reintentos</span><b aria-hidden="true">→</b><span>Bitácora local</span></div></section>
+            <div class="case-intro">
+                <span class="project-code">LG-003 / Automatización</span>
+                <h1 id="case-title">Automatización ERP con Python y RPA</h1>
+                <p class="case-lead">Explorá cómo automatizar tareas repetitivas de un ERP.</p>
+                <div class="case-actions">
+                    <span class="status-tag simulation">Simulador determinista RPA; sin conexión ERP</span>
+                    <a class="btn btn-primary" href="#demostracion">Probar demostración</a>
+
+                </div>
             </div>
-            <aside class="case-side" aria-label="Información del proyecto">
-                <section class="case-card"><h2>Beneficios esperados</h2><ul><li>Documentación del flujo</li><li>Visibilidad del manejo de errores</li><li>Base para una implementación real</li></ul></section>
-                <section class="case-card"><h2>Alcance y límites</h2><p>No controla interfaces ni ejecuta Python. Reportes y tiempos modelados son sintéticos; no se producen exportaciones desde ERP. El CSV descargado contiene la actividad de la simulación.</p></section>
-            </aside>
+            <img class="case-illustration" src="../assets/images/lg-003.svg" alt="Esquema ilustrativo de Automatización ERP con Python y RPA" width="520" height="248">
+        </section>
+        <div class="case-overview" aria-label="Resumen del proyecto">
+            <section class="case-card"><h2>Problema</h2><p>Descargar reportes de forma repetitiva consume tiempo y depende de acciones manuales.</p></section>
+            <section class="case-card"><h2>Solución</h2><p>Simula una cola de tareas con validaciones, reintentos y un registro de actividad.</p></section>
+            <section class="case-card"><h2>Beneficio</h2><p>Evaluá el flujo y el manejo de errores antes de implementar una automatización real.</p></section>
         </div>
+        <p class="case-scope">Simulación local: no controla un ERP, no ejecuta Python ni descarga reportes reales.</p>
+        <details class="case-details">
+            <summary>Detalles técnicos</summary>
+            <div class="case-details-content">
+                <section><h2>Tecnologías y arquitectura</h2><div class="case-tags"><span>Python (arquitectura)</span><span>RPA</span><span>Automatización Windows</span></div><div class="architecture" aria-label="Etapas de arquitectura"><span>Cola sintética</span><b aria-hidden="true">→</b><span>Motor de estados</span><b aria-hidden="true">→</b><span>Validación y reintentos</span><b aria-hidden="true">→</b><span>Bitácora local</span></div></section>
+                <section><h2>Contexto e implementación</h2><p>La descarga repetitiva de reportes desde sistemas empresariales consume tiempo y depende de acciones manuales.</p><p>Máquina de estados JavaScript: inicio, obtención, validación y registro; error transitorio recuperable y error permanente con límite de intentos.</p><p class="demo-small">Implementación independiente de demostración. La experiencia y el enfoque técnico se presentan sin reutilizar código o datos de clientes.</p></section>
+                <section><h2>Beneficios esperados</h2><ul><li>Documentación del flujo</li><li>Visibilidad del manejo de errores</li><li>Base para una implementación real</li></ul></section>
+                <section><h2>Alcance y límites</h2><p>No controla interfaces ni ejecuta Python. Reportes y tiempos modelados son sintéticos; no se producen exportaciones desde ERP. El CSV descargado contiene la actividad de la simulación.</p></section>
+            </div>
+        </details>
         <section id="demostracion" class="demo-shell" aria-labelledby="demo-title">
             <h2 id="demo-title">Simulación interactiva — entorno ficticio</h2>
             <p class="demo-description">Empresa ficticia: DemoComercial S.A. · Moneda: guaraníes (PYG), sin decimales. Todos los nombres, referencias e importes son sintéticos. Las operaciones ocurren en el navegador y no acceden a infraestructura empresarial.</p>
             <noscript><p>Activá JavaScript para ejecutar esta demostración. La ficha técnica permanece disponible.</p></noscript>
             <div data-demo="LG-003"><p>Cargando demostración local…</p></div>
         </section>
+
         <section class="case-card" style="margin-bottom:24px"><h2>¿Necesitás una solución similar?</h2>
           <p>Podemos diseñar una implementación adaptada a las fuentes, procesos y controles de tu empresa.</p>
           <a class="btn btn-primary" href="mailto:lgaray@lgsmartbi.com?subject=LG-003%20-%20Consulta%20LG%20Smart%20BI">Consultar por correo</a>

@@ -26,7 +26,14 @@
       "Mayor trazabilidad conceptual",
       "Criterios de coincidencia auditables"
     ],
-    "limitations": "No consulta bancos ni modifica movimientos. Escenarios sintéticos y estados en memoria. Conserva la edición CSV previa; el formato sin fechas no permite verificar diferencias temporales. La demo bancaria privada anterior no estaba disponible en este checkout."
+    "limitations": "No consulta bancos ni modifica movimientos. Escenarios sintéticos y estados en memoria. Conserva la edición CSV previa; el formato sin fechas no permite verificar diferencias temporales. La demo bancaria privada anterior no estaba disponible en este checkout.",
+    "overview": {
+      "lead": "Compará el banco con tus registros y encontrá diferencias.",
+      "problem": "Revisar extractos y registros a mano dificulta detectar movimientos faltantes o importes incorrectos.",
+      "solution": "Compara ambos registros y separa coincidencias, diferencias y movimientos pendientes.",
+      "benefit": "Concentrá la revisión en las diferencias y consultá los criterios de coincidencia.",
+      "notice": "Datos sintéticos; no se conecta a bancos ni modifica movimientos."
+    }
   },
   {
     "id": "LG-002",
@@ -54,7 +61,14 @@
       "Revisión bidireccional",
       "Clasificación verificable"
     ],
-    "limitations": "No genera ni registra asientos en un ERP. El asiento balanceado de ejemplo no implica correspondencia con gestión. No sustituye controles profesionales de cierre."
+    "limitations": "No genera ni registra asientos en un ERP. El asiento balanceado de ejemplo no implica correspondencia con gestión. No sustituye controles profesionales de cierre.",
+    "overview": {
+      "lead": "Detectá diferencias entre la gestión y el Libro Mayor.",
+      "problem": "Los documentos faltantes o mal registrados dificultan el cierre contable.",
+      "solution": "Compara los registros de gestión con la cuenta Clientes del Libro Mayor, en ambos sentidos.",
+      "benefit": "Identificá las partidas pendientes y revisá qué documentos explican cada diferencia.",
+      "notice": "Datos sintéticos; no registra asientos en un ERP ni sustituye los controles de cierre."
+    }
   },
   {
     "id": "LG-003",
@@ -82,7 +96,14 @@
       "Visibilidad del manejo de errores",
       "Base para una implementación real"
     ],
-    "limitations": "No controla interfaces ni ejecuta Python. Reportes y tiempos modelados son sintéticos; no se producen exportaciones desde ERP. El CSV descargado contiene la actividad de la simulación."
+    "limitations": "No controla interfaces ni ejecuta Python. Reportes y tiempos modelados son sintéticos; no se producen exportaciones desde ERP. El CSV descargado contiene la actividad de la simulación.",
+    "overview": {
+      "lead": "Explorá cómo automatizar tareas repetitivas de un ERP.",
+      "problem": "Descargar reportes de forma repetitiva consume tiempo y depende de acciones manuales.",
+      "solution": "Simula una cola de tareas con validaciones, reintentos y un registro de actividad.",
+      "benefit": "Evaluá el flujo y el manejo de errores antes de implementar una automatización real.",
+      "notice": "Simulación local: no controla un ERP, no ejecuta Python ni descarga reportes reales."
+    }
   },
   {
     "id": "LG-004",
@@ -111,7 +132,14 @@
       "Distinción entre cambios y revisiones periódicas",
       "Visibilidad de dependencias"
     ],
-    "limitations": "No observa carpetas ni lee Parquet. Firmas y metadatos se modelan en JavaScript; las bajas solo afectan el estado en memoria, sin borrar archivos reales."
+    "limitations": "No observa carpetas ni lee Parquet. Firmas y metadatos se modelan en JavaScript; las bajas solo afectan el estado en memoria, sin borrar archivos reales.",
+    "overview": {
+      "lead": "Explorá cómo procesar solo los archivos que cambiaron.",
+      "problem": "Procesar los mismos archivos varias veces genera cargas redundantes y dificulta seguir los cambios.",
+      "solution": "Simula la detección de cambios y su procesamiento, con reintentos y control de versiones.",
+      "benefit": "Entendé qué cambios se procesan y cómo se evitan cargas repetidas.",
+      "notice": "Simulación: no observa carpetas, no lee Parquet ni borra archivos reales."
+    }
   },
   {
     "id": "LG-005",
@@ -139,7 +167,14 @@
       "Separación de válidos y rechazados",
       "Reproducibilidad de resultados"
     ],
-    "limitations": "Estado en memoria por pestaña; no hay bases, CDC ni Python conectados. Los escenarios editados se exportan, pero no reemplazan el dataset base de otras páginas. Anulados se rechazan, no eliminan hechos cargados."
+    "limitations": "Estado en memoria por pestaña; no hay bases, CDC ni Python conectados. Los escenarios editados se exportan, pero no reemplazan el dataset base de otras páginas. Anulados se rechazan, no eliminan hechos cargados.",
+    "overview": {
+      "lead": "Transformá datos de ejemplo en información lista para analizar.",
+      "problem": "Los datos de distintas fuentes pueden incluir tipos incorrectos, duplicados o registros inválidos.",
+      "solution": "Valida y transforma los registros, separa rechazos y actualiza las tablas de demostración.",
+      "benefit": "Obtené datos validados y un registro de los rechazos para alimentar informes.",
+      "notice": "Datos sintéticos y estado en memoria; sin conexión a bases de datos ni ejecución de Python."
+    }
   },
   {
     "id": "LG-006",
@@ -168,7 +203,14 @@
       "Indicadores consistentes de ejemplo",
       "Separación entre capas"
     ],
-    "limitations": "El navegador no se conecta a PostgreSQL. Se entrega un script para base local de demostración; no se validó una instalación PostgreSQL nativa ni la operación productiva."
+    "limitations": "El navegador no se conecta a PostgreSQL. Se entrega un script para base local de demostración; no se validó una instalación PostgreSQL nativa ni la operación productiva.",
+    "overview": {
+      "lead": "Explorá un modelo común para analizar ventas y márgenes.",
+      "problem": "Cada área puede calcular los indicadores de forma distinta al usar datos por separado.",
+      "solution": "Organiza las ventas de ejemplo por productos, clientes, sucursales y fechas en un modelo común.",
+      "benefit": "Revisá indicadores con criterios consistentes y trazables.",
+      "notice": "Modelo de demostración; el navegador no se conecta a PostgreSQL ni a sistemas productivos."
+    }
   },
   {
     "id": "LG-007",
@@ -215,7 +257,14 @@
         "title": "Rentabilidad",
         "description": "Márgenes, costos y comparación interanual."
       }
-    ]
+    ],
+    "overview": {
+      "lead": "Explorá ventas, márgenes y rentabilidad desde una misma vista.",
+      "problem": "La dirección necesita reunir información comercial y analizarla con indicadores confiables.",
+      "solution": "Combina un informe real de Power BI Desktop con una demo web independiente para explorar datos.",
+      "benefit": "Analizá ventas y rentabilidad con filtros e indicadores contrastados con referencias.",
+      "notice": "Las capturas son de Power BI Desktop. La demo JavaScript usa otro dataset; no hay informe embebido ni publicación en Power BI Service."
+    }
   },
   {
     "id": "LG-008",
@@ -243,7 +292,14 @@
       "Separación entre teórico y físico",
       "Explicación de trazabilidad"
     ],
-    "limitations": "BOM y movimientos sintéticos, sin mermas ni reservas de stock. La valorización comercial usa costos históricos separados; no se presenta el BOM como contabilidad de costos real."
+    "limitations": "BOM y movimientos sintéticos, sin mermas ni reservas de stock. La valorización comercial usa costos históricos separados; no se presenta el BOM como contabilidad de costos real.",
+    "overview": {
+      "lead": "Compará los materiales previstos con los movimientos registrados.",
+      "problem": "Producción necesita distinguir el consumo esperado de los materiales realmente registrados.",
+      "solution": "Calcula materiales según recetas y cantidades, y los compara con movimientos de ejemplo.",
+      "benefit": "Detectá diferencias entre el consumo teórico y el registrado.",
+      "notice": "Recetas y movimientos sintéticos; sin mermas ni reservas de stock ni contabilidad de costos real."
+    }
   },
   {
     "id": "LG-009",
@@ -271,7 +327,14 @@
       "Comprobación de comisiones",
       "Separación de eventos"
     ],
-    "limitations": "Tasas y plazos didácticos, sin condiciones fiscales o contractuales reales. Usa días calendario. No accede a procesadoras, bancos o ventas reales."
+    "limitations": "Tasas y plazos didácticos, sin condiciones fiscales o contractuales reales. Usa días calendario. No accede a procesadoras, bancos o ventas reales.",
+    "overview": {
+      "lead": "Revisá si las ventas con tarjeta se liquidaron correctamente.",
+      "problem": "Las ventas pueden acreditarse en fechas distintas, con comisiones o importes que no coinciden.",
+      "solution": "Compara ventas y liquidaciones, calcula comisiones y clasifica pendientes y diferencias.",
+      "benefit": "Priorizá liquidaciones faltantes y revisá las comisiones aplicadas.",
+      "notice": "Tasas y plazos didácticos; sin acceso a procesadoras, bancos ni ventas reales."
+    }
   },
   {
     "id": "LG-010",
@@ -300,7 +363,14 @@
       "Exposición de controles necesarios",
       "Separación clara de simulación e IA real"
     ],
-    "limitations": "No usa IA, no interpreta preguntas libres y no consulta SQL ni servicios externos. Una implementación real con LLM requeriría identidad, herramientas de solo lectura, permisos y evaluación."
+    "limitations": "No usa IA, no interpreta preguntas libres y no consulta SQL ni servicios externos. Una implementación real con LLM requeriría identidad, herramientas de solo lectura, permisos y evaluación.",
+    "overview": {
+      "lead": "Consultá ventas y márgenes con preguntas predefinidas.",
+      "problem": "Los usuarios de negocio necesitan consultar datos sin escribir consultas técnicas.",
+      "solution": "Ofrece cinco consultas predefinidas y muestra los datos que respaldan cada respuesta.",
+      "benefit": "Explorá respuestas verificables y los límites de una futura solución con IA.",
+      "notice": "No utiliza IA ni admite preguntas libres. Las consultas operan sobre datos sintéticos en el navegador."
+    }
   },
   {
     "id": "LG-011",
@@ -329,7 +399,14 @@
       "Explicación de alertas",
       "Modelo de seguimiento"
     ],
-    "limitations": "No supervisa tareas del sistema ni envía alertas. Eventos y duraciones son sintéticos; recargar restablece el escenario."
+    "limitations": "No supervisa tareas del sistema ni envía alertas. Eventos y duraciones son sintéticos; recargar restablece el escenario.",
+    "overview": {
+      "lead": "Identificá fallos y demoras en un historial de ejecuciones.",
+      "problem": "Sin seguimiento es difícil saber qué tareas terminaron bien, fallaron o requirieron reintentos.",
+      "solution": "Organiza un historial de ejemplo con filtros por proceso, estado y fecha, y un tiempo límite configurable.",
+      "benefit": "Identificá fallos, reintentos y desvíos respecto del tiempo esperado.",
+      "notice": "Historial y duraciones sintéticos; no supervisa tareas reales ni envía alertas."
+    }
   },
   {
     "id": "LG-012",
@@ -359,6 +436,13 @@
       "Archivo descargable",
       "Conversión visible"
     ],
-    "limitations": "Solo CSV, hasta 1 MiB y 20.000 registros. No interpreta XLS/XLSX ni macros. Las opciones de exclusión y cambio de texto son explícitas; CSV no conserva tipos de Excel."
+    "limitations": "Solo CSV, hasta 1 MiB y 20.000 registros. No interpreta XLS/XLSX ni macros. Las opciones de exclusión y cambio de texto son explícitas; CSV no conserva tipos de Excel.",
+    "overview": {
+      "lead": "Prepará archivos CSV para trabajar en Excel o BI.",
+      "problem": "Los archivos con separadores distintos o registros repetidos dificultan las cargas y conciliaciones.",
+      "solution": "Lee CSV locales, valida el formato y permite elegir las transformaciones antes de descargar.",
+      "benefit": "Obtené un CSV descargable, conservando códigos y campos vacíos.",
+      "notice": "Solo CSV: hasta 1 MiB y 20.000 registros. No procesa XLS/XLSX ni macros; CSV no conserva tipos de Excel."
+    }
   }
 ]
