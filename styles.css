@@ -3,8 +3,11 @@
     --bg-secondary: #0D1B2A;
     --card: #132238;
     --card-strong: #172B45;
-    --blue: #1976D2;
-    --accent: #39A9DB;
+    --blue: #344B83;
+    --blue-hover: #405C94;
+    --blue-rgb: 52, 75, 131;
+    --accent-rgb: 154, 176, 214;
+    --accent: #9AB0D6;
     --text: #F5F7FA;
     --muted: #A9B6C4;
     --green: #28C76F;
@@ -20,7 +23,7 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: calc(var(--header-height) + 20px);
+    scroll-padding-top: var(--header-height);
 }
 
 body {
@@ -38,8 +41,8 @@ body::before {
     inset: 0;
     pointer-events: none;
     background:
-        linear-gradient(rgba(57, 169, 219, 0.04) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(57, 169, 219, 0.035) 1px, transparent 1px);
+        linear-gradient(rgba(var(--accent-rgb), 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(var(--accent-rgb), 0.035) 1px, transparent 1px);
     background-size: 48px 48px;
     mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.9), transparent 78%);
 }
@@ -165,7 +168,13 @@ textarea {
 .site-nav a:focus-visible,
 .site-nav a.is-active {
     color: var(--text);
-    background: rgba(57, 169, 219, 0.12);
+    background: rgba(var(--accent-rgb), 0.12);
+}
+
+.site-nav a.is-active {
+    color: var(--text);
+    background: var(--blue);
+    box-shadow: inset 0 -3px var(--accent);
 }
 
 .menu-toggle {
@@ -207,9 +216,13 @@ textarea {
 }
 
 .btn-primary {
-    background: linear-gradient(135deg, var(--blue), var(--accent));
+    background: var(--blue);
     color: white;
-    box-shadow: 0 12px 34px rgba(25, 118, 210, 0.28);
+    box-shadow: 0 12px 34px rgba(var(--blue-rgb), 0.28);
+}
+
+.btn-primary:hover {
+    background: var(--blue-hover);
 }
 
 .btn-secondary {
@@ -219,7 +232,7 @@ textarea {
 }
 
 .btn-secondary:hover {
-    border-color: rgba(57, 169, 219, 0.6);
+    border-color: rgba(var(--accent-rgb), 0.6);
 }
 
 .btn-small {
@@ -315,10 +328,10 @@ textarea {
 }
 
 .dashboard-panel {
-    border: 1px solid rgba(57, 169, 219, 0.28);
+    border: 1px solid rgba(var(--accent-rgb), 0.28);
     border-radius: var(--radius);
     background:
-        linear-gradient(145deg, rgba(25, 118, 210, 0.2), transparent 42%),
+        linear-gradient(145deg, rgba(var(--blue-rgb), 0.2), transparent 42%),
         linear-gradient(180deg, rgba(19, 34, 56, 0.96), rgba(13, 27, 42, 0.94));
     box-shadow: var(--shadow);
     padding: 18px;
@@ -382,7 +395,7 @@ textarea {
     min-width: 24px;
     border-radius: 6px 6px 0 0;
     background: linear-gradient(180deg, var(--accent), var(--blue));
-    box-shadow: 0 0 28px rgba(57, 169, 219, 0.22);
+    box-shadow: 0 0 28px rgba(var(--accent-rgb), 0.22);
 }
 
 .data-flow,
@@ -396,9 +409,9 @@ textarea {
 .data-flow span,
 .flow span {
     padding: 8px 10px;
-    border: 1px solid rgba(57, 169, 219, 0.28);
+    border: 1px solid rgba(var(--accent-rgb), 0.28);
     border-radius: var(--radius);
-    background: rgba(57, 169, 219, 0.1);
+    background: rgba(var(--accent-rgb), 0.1);
     color: var(--text);
     font-size: 0.86rem;
     font-weight: 700;
@@ -562,10 +575,10 @@ textarea {
     gap: 28px;
     align-items: center;
     padding: 34px;
-    border: 1px solid rgba(57, 169, 219, 0.32);
+    border: 1px solid rgba(var(--accent-rgb), 0.32);
     border-radius: var(--radius);
     background:
-        linear-gradient(135deg, rgba(25, 118, 210, 0.18), rgba(40, 199, 111, 0.1)),
+        linear-gradient(135deg, rgba(var(--blue-rgb), 0.18), rgba(40, 199, 111, 0.1)),
         var(--card);
     box-shadow: var(--shadow);
 }
@@ -601,7 +614,7 @@ textarea {
 }
 
 .contact-links a:hover {
-    border-color: rgba(57, 169, 219, 0.58);
+    border-color: rgba(var(--accent-rgb), 0.58);
 }
 
 .contact-form {

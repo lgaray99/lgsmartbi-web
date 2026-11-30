@@ -54,7 +54,7 @@
     }
     </script>
 </head>
-<body>
+<body class="portfolio-home">
     <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
 
     <header class="site-header" data-header>
@@ -187,15 +187,18 @@
             <div class="container">
                 <div class="section-heading">
                     <p class="eyebrow">Portafolio técnico y comercial</p>
-                    <h2>Soluciones que podés explorar</h2>
+                    <h2 id="projects-title">Soluciones que podés explorar</h2>
                     <p>Doce casos de finanzas, datos y automatización. Probá los motores locales y explorá las arquitecturas, con alcances y límites visibles en cada proyecto.</p>
                 </div>
                 <div class="portfolio-legend"><span class="status-tag functional">Demostración funcional</span> Procesa datos en el navegador. <span class="status-tag simulation">Simulación interactiva</span> Ilustra sistemas externos.</div>
                 <div class="project-filterbar" data-project-filters role="group" aria-label="Filtrar proyectos">
 <button type="button" data-filter="Todos" aria-pressed="true">Todos</button><button type="button" data-filter="Finanzas" aria-pressed="false">Finanzas</button><button type="button" data-filter="Data Engineering" aria-pressed="false">Data Engineering</button><button type="button" data-filter="Automatización" aria-pressed="false">Automatización</button><button type="button" data-filter="Business Intelligence" aria-pressed="false">Business Intelligence</button><button type="button" data-filter="Operaciones" aria-pressed="false">Operaciones</button><button type="button" data-filter="IA y datos" aria-pressed="false">IA y datos</button>
                 </div>
-                <p class="project-count" data-project-count role="status" aria-live="polite">12 de 12 proyectos visibles</p>
-                <div class="project-list">
+                <div class="project-results">
+                    <p class="project-count" data-project-count role="status" aria-live="polite">12 de 12 proyectos visibles</p>
+                    <p class="project-scroll-hint">Desplazá la lista para explorar los proyectos ↓</p>
+                </div>
+                <div class="project-list" tabindex="0" role="region" aria-labelledby="projects-title">
                 <!-- portfolio:cards:start -->
 <article class="project-card" data-category="Finanzas">
         <img src="assets/images/lg-001.svg" alt="Ilustración sintética del proyecto Conciliación bancaria automatizada" loading="lazy" width="520" height="248">
@@ -398,7 +401,7 @@
                 </div>
 
                 <aside class="profile-card reveal" aria-label="Responsable técnico">
-                    <img src="assets/images/luis-garay-perfil.webp" alt="Luis Garay, responsable técnico de LG Smart BI" width="640" height="800" loading="lazy" style="height:auto;max-width:384px;margin-inline:auto">
+                    <img src="assets/images/luis-garay-perfil.webp" alt="Luis Garay, responsable técnico de LG Smart BI" width="640" height="800" loading="lazy">
                     <div>
                         <p class="eyebrow">Responsable técnico</p>
                         <h3>Luis Garay</h3>
